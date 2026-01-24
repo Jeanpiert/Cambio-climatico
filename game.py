@@ -1,5 +1,3 @@
-# -*- coding: utf-8 -*-
-
 import random
 import threading
 import sounddevice as sd
@@ -350,4 +348,5 @@ def draw():
         )
 
 # Ejecutar
+
 pgzrun.go()
